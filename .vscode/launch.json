@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Demo do Lab", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["demo"], "console": "integratedTerminal" },
+    { "name": "Verificar auditoria", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["verify"], "console": "integratedTerminal" }
+  ]
+}
