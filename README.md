@@ -39,7 +39,4 @@ Foco: autenticação, permissões, trilha de auditoria e detecção simples de a
 - Cadeia de hash detecta edição no meio, mas não apagar o **final** do arquivo → guarde o último hash em outro lugar
 - Regras são fixas em `RULES` (`lab/abuse.py`) — ajuste limites conforme o tráfego real
 - Contagem de abuso em memória, por processo
-
-## Plugar no Evalon
-Importe `Lab` e chame nas rotas do backend: `login` → `post_review` → `delete_review`.
-Cada ação já passa por permissão + detecção de abuso + auditoria.
+- 
