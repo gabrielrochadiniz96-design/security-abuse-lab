@@ -1,4 +1,4 @@
-# 🛡️ Security & Abuse Lab — Evalon / V!BE GameTech
+# 🛡️ Security & Abuse Lab
 
 Projeto **defensivo** em Python (só biblioteca padrão, sem `pip install`).
 Foco: autenticação, permissões, trilha de auditoria e detecção simples de abuso.
